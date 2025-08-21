@@ -1,0 +1,51 @@
+body{
+	font-family: monospace;
+	font-size: 13pt;
+}
+ 
+th{
+	text-align: left;
+}
+ 
+img{
+	width: 100%;
+	margin-bottom: 10px;
+}
+ 
+.kotak{
+	border: 1px solid black;
+	width: 60%;
+	margin: 10px auto;
+	padding: 20px;
+}
+ 
+.judul{
+	text-align: center;
+        background: yellow;
+}
+ 
+.blok{
+	overflow: hidden;
+}
+ 
+.kiri{
+	width: 22%;
+	float: left;
+	height: 50px;
+
+}
+ 
+.kanan{
+	width: 70%;
+	padding:0px 20px;	
+	float: left;
+}
+ 
+.bawah{
+	width:75%;
+	float: center;
+	margin-bottom: 70px;
+	background-image: 90px;
+	background-size: cover;
+	background-repeat: no-repeat,repeat;
+}
